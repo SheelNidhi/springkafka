@@ -7,6 +7,7 @@ import org.springframework.context.annotation.Configuration;
 @Configuration
 public class EngineConfig {
 
+
     @Value("${engine.specialcar.speedLimit}")
     public int speedLimit;
 
