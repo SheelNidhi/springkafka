@@ -1,0 +1,8 @@
+engine:
+  specialcar:
+    speedLimit:
+      200
+
+  slowcar:
+    speedLimit:
+      80
