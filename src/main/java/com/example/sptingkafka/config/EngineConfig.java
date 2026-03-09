@@ -11,6 +11,7 @@ public class EngineConfig {
     @Value("${engine.specialcar.speedLimit}")
     public int speedLimit;
 
+
     @Value("${engine.slowcar}")
     public int slowspeedLimit;
     @Bean
